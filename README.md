@@ -10,7 +10,7 @@ Please configure the following settings in order to run the project correctly:
 
 - Install Java 17
 
-- Configure JAVA_HOME with C:\...path...\jdk-17 in environment variables
+- Configure JAVA_HOME with C:\\...path...\jdk-17 in environment variables
 
 - Put first in the variable Path %JAVA_HOME%\bin
 
