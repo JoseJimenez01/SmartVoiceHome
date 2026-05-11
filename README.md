@@ -8,7 +8,9 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 Please configure the following settings in order to run the project correctly:
 
-- Install Java 17
+- Don't configure nothing and just install the previous exported apk that you can find in ...\SmartVoiceHome\android\app\build\outputs\release\app-release.apk
+
+- or Install Java 17
 
 - Configure JAVA_HOME with C:\\...path...\jdk-17 in environment variables
 
