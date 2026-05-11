@@ -4,6 +4,18 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
 
+## Before Executing
+
+Please configure the following settings in order to run the project correctly:
+
+- Install Java 17
+
+- Configure JAVA_HOME with C:\...path...\jdk-17 in environment variables
+
+- Put first in the variable Path %JAVA_HOME%\bin
+
+- Have an Android(>=7) device emulator turned on, or connect a Android(>=7) device to your PC (important this step)
+
 ## Step 1: Start Metro
 
 First, you will need to run **Metro**, the JavaScript build tool for React Native.
